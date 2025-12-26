@@ -1,0 +1,59 @@
+# ======================
+# Python
+# ======================
+*.pyc
+*~
+__pycache__/
+
+# ======================
+# Virtual Environment
+# ======================
+.env
+.env/
+venv/
+.venv/
+env/
+ENV/
+myenv/
+myvenv/
+
+# ======================
+# Database
+# ======================
+db.sqlite3
+db.sqlite3-journal
+
+# ======================
+# Django
+# ======================
+*.log
+local_settings.py
+media/
+
+# ======================
+# Static folder (project root)
+# ======================
+static/
+
+# ======================
+# macOS
+# ======================
+.DS_Store
+._*
+.fseventsd
+.Spotlight-V100
+
+# ======================
+# Windows
+# ======================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ======================
+# Visual Studio Code
+# ======================
+.vscode/
+.history/
+*.code-workspace
